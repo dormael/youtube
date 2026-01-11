@@ -40,6 +40,10 @@ func TestExtractVideoId(t *testing.T) {
 			input:      "https://www.youtube.com/watch?v=-D2IEZbn5Xs&list=PLQUru4nFApg_ocT-XYXFg50_l4V2BRtwi&index=15",
 			expectedID: "-D2IEZbn5Xs",
 		},
+		{
+			input:      "https://www.youtube.com/live/01emVBJkf4s?si=X7LsijDdkHFV3trc",
+			expectedID: "01emVBJkf4s",
+		},
 	}
 
 	for _, tc := range testcases {
